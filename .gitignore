@@ -1,0 +1,28 @@
+# Virtual environment
+.venv/
+venv/
+
+# Dataset (excluded per competition rules / assignment brief)
+data/
+*.csv
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE
+.idea/
+
+# Submission outputs
+submissions/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+catboost_info/
+
+*.iml
